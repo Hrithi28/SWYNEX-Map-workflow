@@ -1,0 +1,7 @@
+I completed Task 1 of my AI Workflow Automation internship at @SWYNEX Technologies: mapping a lead routing workflow on synthetic data.
+
+I defined the routing states and owner rules, built a small Python router, and checked it against 6 validation cases.
+
+My takeaway: rule order matters. A closed lead on its final attempt should be archived, not escalated.
+
+#SWYNEX #Internship

@@ -1,0 +1,19 @@
+T01 PASS  Normal input (24 supplied records)
+  expected: ARCHIVED=9 ESCALATED=5 ASSIGNED=5 FOLLOW_UP=5 REJECTED=0
+  observed: ARCHIVED=9 ESCALATED=5 ASSIGNED=5 FOLLOW_UP=5 REJECTED=0
+T02 PASS  Empty input (header only)
+  expected: input has no records
+  observed: input has no records
+T03 PASS  Missing segment (synthetic)
+  expected: REJECTED | Data Steward | missing segment
+  observed: REJECTED | Data Steward | missing segment
+T04 PASS  Constraint violation: attempt=4 (synthetic)
+  expected: REJECTED | Data Steward | attempt outside 1-3
+  observed: REJECTED | Data Steward | attempt outside 1-3
+T05 PASS  Duplicate event_id (synthetic)
+  expected: REJECTED | Data Steward | duplicate event_id
+  observed: REJECTED | Data Steward | duplicate event_id
+T06 PASS  Rule order: closed at attempt 3 (synthetic)
+  expected: ARCHIVED | None | R2: lead closed
+  observed: ARCHIVED | None | R2: lead closed
+6/6 passed

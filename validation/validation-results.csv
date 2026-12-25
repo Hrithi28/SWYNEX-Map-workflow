@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (24 supplied records),ARCHIVED=9 ESCALATED=5 ASSIGNED=5 FOLLOW_UP=5 REJECTED=0,ARCHIVED=9 ESCALATED=5 ASSIGNED=5 FOLLOW_UP=5 REJECTED=0,PASS,validation/test-log.txt
+T02,Empty input (header only),input has no records,input has no records,PASS,validation/test-log.txt
+T03,Missing segment (synthetic),REJECTED | Data Steward | missing segment,REJECTED | Data Steward | missing segment,PASS,validation/test-log.txt
+T04,Constraint violation: attempt=4 (synthetic),REJECTED | Data Steward | attempt outside 1-3,REJECTED | Data Steward | attempt outside 1-3,PASS,validation/test-log.txt
+T05,Duplicate event_id (synthetic),REJECTED | Data Steward | duplicate event_id,REJECTED | Data Steward | duplicate event_id,PASS,validation/test-log.txt
+T06,Rule order: closed at attempt 3 (synthetic),ARCHIVED | None | R2: lead closed,ARCHIVED | None | R2: lead closed,PASS,validation/test-log.txt

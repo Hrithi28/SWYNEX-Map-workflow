@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB; node [shape=box, style="rounded,filled", fillcolor="#eef4ff", fontname="Helvetica"]; edge [fontname="Helvetica", fontsize=11];
+ NEW [label="NEW\nlead event received"]; V [shape=diamond, label="R1: record valid?"];
+ C [shape=diamond, label="R2: status = closed?"]; A [shape=diamond, label="R3: attempt = 3?"]; S [shape=diamond, label="R4/R5: status?"];
+ REJ [label="REJECTED\nData Steward", fillcolor="#ffe5e5"]; ARC [label="ARCHIVED\nno owner", fillcolor="#eeeeee"];
+ ESC [label="ESCALATED\nSales Manager", fillcolor="#fff0d6"];
+ ASG [label="ASSIGNED\nsegment owner", fillcolor="#e3f6e3"]; FUP [label="FOLLOW_UP\nsegment owner", fillcolor="#e3f6e3"];
+ NEW->V; V->REJ [label="no"]; V->C [label="yes"]; C->ARC [label="yes"]; C->A [label="no"];
+ A->ESC [label="yes"]; A->S [label="no"]; S->ASG [label="open"]; S->FUP [label="pending"];
+}
